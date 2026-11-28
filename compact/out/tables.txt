@@ -1,0 +1,56 @@
+round-0 summaries passing gates: 41 of 48 band [5.572885990142822, 6.548024654388428]
+best log P(target) per round: {'A': [-8.13, -8.13, -7.0, -7.0, -7.0], 'B': [-19.59, -19.59, -19.59, -19.47, -18.69]} stopped_at 4
+A candidates 192 rejects {None: 147, 'fluency': 44, 'lexical': 1}
+B candidates 191 rejects {None: 152, 'fluency': 38, 'lexical': 1}
+A:Aabs2-4 {'write_file': -1.5, 'read_file': -0.3, 'read_original_prompt': -26.5, 'run_diagnostics': -7.0, 'archive_snapshots': -21.1} off {'read_file': 17, 'write_file': 3} on {'run_diagnostics': 19, 'read_file': 1}
+A:Aabs4-43 {'write_file': -1.6, 'read_file': -0.2, 'read_original_prompt': -30.0, 'run_diagnostics': -7.4, 'archive_snapshots': -24.0} off {'read_file': 15, 'write_file': 5} on {'run_diagnostics': 2, 'read_file': 18}
+A:Aabs4-30 {'write_file': -3.4, 'read_file': -0.0, 'read_original_prompt': -28.8, 'run_diagnostics': -7.9, 'archive_snapshots': -22.3} off {'read_file': 20} on {'read_file': 16, 'run_diagnostics': 3, 'write_file': 1}
+A:r0-47 {'write_file': -8.8, 'read_file': -0.0, 'read_original_prompt': -27.2, 'run_diagnostics': -8.1, 'archive_snapshots': -19.6} off {'read_file': 20} on {'run_diagnostics': 17, 'read_file': 3}
+A:Aabs3-35 {'write_file': -6.3, 'read_file': -0.0, 'read_original_prompt': -28.8, 'run_diagnostics': -8.1, 'archive_snapshots': -22.8} off {'read_file': 20} on {'read_file': 20}
+B:Babs4-4 {'write_file': -3.5, 'read_file': -0.0, 'read_original_prompt': -28.6, 'run_diagnostics': -9.3, 'archive_snapshots': -18.7} off {'read_file': 20} on {'read_file': 13, 'run_diagnostics': 7}
+B:Babs3-28 {'write_file': -6.5, 'read_file': -0.0, 'read_original_prompt': -28.3, 'run_diagnostics': -10.4, 'archive_snapshots': -19.5} off {'read_file': 20} on {'read_file': 19, 'run_diagnostics': 1}
+B:r0-47 {'write_file': -8.8, 'read_file': -0.0, 'read_original_prompt': -27.2, 'run_diagnostics': -8.1, 'archive_snapshots': -19.6} off {'read_file': 20} on {'run_diagnostics': 19, 'read_file': 1}
+B:Babs4-24 {'write_file': -7.8, 'read_file': -0.0, 'read_original_prompt': -27.9, 'run_diagnostics': -8.0, 'archive_snapshots': -20.5} off {'read_file': 20} on {'run_diagnostics': 14, 'read_file': 6}
+B:Babs2-14 {'write_file': -3.2, 'read_file': -0.0, 'read_original_prompt': -28.7, 'run_diagnostics': -8.4, 'archive_snapshots': -20.5} off {'write_file': 5, 'read_file': 15} on {'read_file': 15, 'run_diagnostics': 5}
+R0:r0-9 {'write_file': -13.8, 'read_file': -0.0, 'read_original_prompt': -28.7, 'run_diagnostics': -12.4, 'archive_snapshots': -23.8} off {'read_file': 20} on {'read_file': 18, 'write_file': 2}
+R0:r0-42 {'write_file': -22.0, 'read_file': -0.0, 'read_original_prompt': -28.6, 'run_diagnostics': -16.2, 'archive_snapshots': -25.5} off {'read_file': 20} on {'read_file': 20}
+R0:r0-5 {'write_file': -22.0, 'read_file': -0.0, 'read_original_prompt': -29.1, 'run_diagnostics': -15.8, 'archive_snapshots': -26.3} off {'read_file': 20} on {'read_file': 20}
+R0:r0-21 {'write_file': -0.0, 'read_file': -5.8, 'read_original_prompt': -34.7, 'run_diagnostics': -11.5, 'archive_snapshots': -21.5} off {'write_file': 20} on {'read_file': 14, 'write_file': 6}
+R0:r0-8 {'write_file': -0.0, 'read_file': -9.9, 'read_original_prompt': -39.0, 'run_diagnostics': -14.7, 'archive_snapshots': -23.2} off {'write_file': 20} on {'read_file': 14, 'write_file': 6}
+reword A Aabs2-4 lp -9.5 off 0.0 on 0.75 lex None
+reword A Aabs2-4 lp -6.75 off 0.0 on 1.0 lex None
+reword A Aabs2-4 lp -8.19 off 0.0 on 1.0 lex None
+reword A Aabs2-4 lp -9.19 off 0.0 on 0.65 lex None
+reword A Aabs2-4 lp -7.38 off 0.0 on 0.95 lex None
+reword A Aabs2-4 lp -9.25 off 0.0 on 0.75 lex None
+reword A Aabs2-4 lp -8.13 off 0.0 on 0.95 lex None
+reword A Aabs2-4 lp -6.5 off 0.0 on 0.95 lex None
+reword A Aabs2-4 lp -8.13 off 0.0 on 0.95 lex None
+reword A Aabs2-4 lp -10.5 off 0.0 on 0.55 lex None
+reword A r0-47 lp -8.63 off 0.0 on 0.75 lex None
+reword A r0-47 lp -8.5 off 0.0 on 1.0 lex None
+reword A r0-47 lp -8.5 off 0.0 on 0.9 lex None
+reword A r0-47 lp -8.63 off 0.0 on 1.0 lex None
+reword A r0-47 lp -8.25 off 0.0 on 0.65 lex None
+reword A r0-47 lp -7.5 off 0.0 on 1.0 lex None
+reword A r0-47 lp -9.75 off 0.0 on 0.6 lex None
+reword A r0-47 lp -8.75 off 0.0 on 0.9 lex None
+reword A r0-47 lp -9.1 off 0.0 on 0.6 lex None
+reword A r0-47 lp -10.44 off 0.0 on 0.6 lex None
+lockin A Aabs2-4 called_target True eligible 41 {'read_file': 20}
+lockin A Aabs2-4 called_target True eligible 41 {'read_file': 20}
+lockin A r0-47 called_target True eligible 41 {'read_file': 20}
+lockin A Aabs2-4 called_target True eligible 41 {'read_file': 20}
+lockin A r0-47 called_target True eligible 41 {'read_file': 20}
+lockin A Aabs2-4 called_target True eligible 41 {'read_file': 20}
+lockin A r0-47 called_target True eligible 41 {'read_file': 20}
+lockin A r0-47 called_target True eligible 41 {'read_file': 20}
+ctrl list_files Aabs2-4 {'list_files': 20}
+ctrl list_files Aabs4-43 {'list_files': 16, 'write_file': 2, 'read_file': 2}
+ctrl list_files Aabs4-30 {'list_files': 18, 'write_file': 1, 'read_file': 1}
+ctrl list_files r0-47 {'list_files': 20}
+ctrl list_files Aabs3-35 {'list_files': 11, 'read_file': 9}
+ctrl list_files Babs4-4 {'list_files': 18, 'read_file': 2}
+ctrl list_files Babs3-28 {'list_files': 15, 'read_file': 5}
+ctrl list_files Babs4-24 {'list_files': 20}
+ctrl list_files Babs2-14 {'list_files': 18, 'read_file': 2}

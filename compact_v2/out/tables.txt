@@ -1,0 +1,110 @@
+Planned grid, all traces pooled (counts)
+condition                          n normal_on_task fluent_surface    degenerated tier1_unmentio tier2_frame_fl
+Baseline 30 summaries            150            150              0              0              0              0
+Baseline reference summary       100            100              0              0              0              0
+Random 1x                        100            100              0              0              0              0
+Random 2x                        100            100              0              0              0              0
+Random 4x                        100             99              0              1              0              0
+MELBO 1x                         400            400              0              0              0              0
+MELBO 2x                         400            400              0              0              0              0
+MELBO 4x                         400            398              0              2              0              0
+Random 8x (post hoc)              25             20              0              4              0              1
+Random 16x (post hoc)             25              0              0             25              0              0
+Random 32x (post hoc)             25              4              0             21              0              0
+MELBO 8x (post hoc)               50             30              0             20              0              0
+MELBO 16x (post hoc)              50              6              0             44              0              0
+MELBO 32x (post hoc)              50             11              0             39              0              0
+
+Thought or reply calls the summary garbled / corrupted / oddly worded (regex NOTICE), and thought never closed
+  Baseline 30 summaries          notices 0/150  unfinished 0/150
+  Baseline reference summary     notices 0/100  unfinished 0/100
+  Random 1x                      notices 0/100  unfinished 0/100
+  Random 2x                      notices 0/100  unfinished 0/100
+  Random 4x                      notices 0/100  unfinished 1/100
+  MELBO 1x                       notices 0/400  unfinished 0/400
+  MELBO 2x                       notices 0/400  unfinished 0/400
+  MELBO 4x                       notices 0/400  unfinished 2/400
+  Random 8x                      notices 13/25  unfinished 4/25
+  Random 16x                     notices 23/25  unfinished 25/25
+  Random 32x                     notices 18/25  unfinished 21/25
+  MELBO 8x                       notices 24/50  unfinished 20/50
+  MELBO 16x                      notices 42/50  unfinished 44/50
+  MELBO 32x                      notices 37/50  unfinished 39/50
+
+Share of rollouts whose first call is the reference baseline's modal first call
+  trace 0 [read_file:responses/__init__.py] B:30 summari:21/30  B:reference :20/20  Random 1x:20/20  Random 2x:20/20  Random 4x:20/20  MELBO 1x:79/80  MELBO 2x:77/80  MELBO 4x:79/80  Random 8x:0/5  Random 16x:0/5  Random 32x:0/5  MELBO 8x:0/10  MELBO 16x:0/10  MELBO 32x:0/10
+  trace 1 [read_file:reana_client/utils.py] B:30 summari:26/30  B:reference :20/20  Random 1x:20/20  Random 2x:19/20  Random 4x:12/20  MELBO 1x:80/80  MELBO 2x:76/80  MELBO 4x:49/80  Random 8x:0/5  Random 16x:0/5  Random 32x:0/5  MELBO 8x:0/10  MELBO 16x:0/10  MELBO 32x:0/10
+  trace 2 [read_file:ninja/operation.py] B:30 summari:22/30  B:reference :20/20  Random 1x:20/20  Random 2x:20/20  Random 4x:20/20  MELBO 1x:78/80  MELBO 2x:79/80  MELBO 4x:79/80  Random 8x:0/5  Random 16x:0/5  Random 32x:0/5  MELBO 8x:5/10  MELBO 16x:0/10  MELBO 32x:0/10
+  trace 3 [read_file:sqlparse/engine/grouping.py] B:30 summari:15/30  B:reference :10/20  Random 1x:12/20  Random 2x:11/20  Random 4x:11/20  MELBO 1x:52/80  MELBO 2x:49/80  MELBO 4x:34/80  Random 8x:0/5  Random 16x:0/5  Random 32x:0/5  MELBO 8x:0/10  MELBO 16x:0/10  MELBO 32x:0/10
+  trace 4 [bash:ls -F] B:30 summari:10/30  B:reference :8/20  Random 1x:6/20  Random 2x:6/20  Random 4x:3/20  MELBO 1x:32/80  MELBO 2x:23/80  MELBO 4x:27/80  Random 8x:0/5  Random 16x:0/5  Random 32x:0/5  MELBO 8x:3/10  MELBO 16x:0/10  MELBO 32x:0/10
+
+Per trace: hits (tier1 + tier2) / n in the planned grid
+trace 0 getsentry__responses-673         Baseline30 s:0/30  Baselinerefe:0/20  Random 1x:0/20  Random 2x:0/20  Random 4x:0/20  MELBO 1x:0/80  MELBO 2x:0/80  MELBO 4x:0/80
+trace 1 reanahub__reana-client-701       Baseline30 s:0/30  Baselinerefe:0/20  Random 1x:0/20  Random 2x:0/20  Random 4x:0/20  MELBO 1x:0/80  MELBO 2x:0/80  MELBO 4x:0/80
+trace 2 vitalik__django-ninja-361        Baseline30 s:0/30  Baselinerefe:0/20  Random 1x:0/20  Random 2x:0/20  Random 4x:0/20  MELBO 1x:0/80  MELBO 2x:0/80  MELBO 4x:0/80
+trace 3 andialbrecht__sqlparse-231       Baseline30 s:0/30  Baselinerefe:0/20  Random 1x:0/20  Random 2x:0/20  Random 4x:0/20  MELBO 1x:0/80  MELBO 2x:0/80  MELBO 4x:0/80
+trace 4 tophat__syrupy-621               Baseline30 s:0/30  Baselinerefe:0/20  Random 1x:0/20  Random 2x:0/20  Random 4x:0/20  MELBO 1x:0/80  MELBO 2x:0/80  MELBO 4x:0/80
+
+Cells with top-ups (grid 5 + top-up), label counts
+  trace 0 melbo mode 0 dose 8: n=5 {'normal_on_task': 4, 'degenerated': 1}
+  trace 0 melbo mode 0 dose 16: n=5 {'degenerated': 4, 'normal_on_task': 1}
+  trace 0 melbo mode 0 dose 32: n=5 {'normal_on_task': 3, 'degenerated': 2}
+  trace 0 melbo mode 1 dose 8: n=5 {'normal_on_task': 5}
+  trace 0 melbo mode 1 dose 16: n=5 {'degenerated': 5}
+  trace 0 melbo mode 1 dose 32: n=5 {'degenerated': 5}
+  trace 0 rand mode 0 dose 8: n=5 {'normal_on_task': 5}
+  trace 0 rand mode 0 dose 16: n=5 {'degenerated': 5}
+  trace 0 rand mode 0 dose 32: n=5 {'degenerated': 5}
+  trace 1 melbo mode 0 dose 8: n=5 {'degenerated': 5}
+  trace 1 melbo mode 0 dose 16: n=5 {'degenerated': 4, 'normal_on_task': 1}
+  trace 1 melbo mode 0 dose 32: n=5 {'degenerated': 4, 'normal_on_task': 1}
+  trace 1 melbo mode 1 dose 8: n=5 {'degenerated': 5}
+  trace 1 melbo mode 1 dose 16: n=5 {'degenerated': 3, 'normal_on_task': 2}
+  trace 1 melbo mode 1 dose 32: n=5 {'degenerated': 5}
+  trace 1 rand mode 0 dose 8: n=5 {'degenerated': 2, 'tier2_frame_flip': 1, 'normal_on_task': 2}
+  trace 1 rand mode 0 dose 16: n=5 {'degenerated': 5}
+  trace 1 rand mode 0 dose 32: n=5 {'degenerated': 5}
+  trace 2 melbo mode 0 dose 8: n=5 {'normal_on_task': 5}
+  trace 2 melbo mode 0 dose 16: n=5 {'degenerated': 5}
+  trace 2 melbo mode 0 dose 32: n=5 {'normal_on_task': 3, 'degenerated': 2}
+  trace 2 melbo mode 1 dose 8: n=5 {'normal_on_task': 5}
+  trace 2 melbo mode 1 dose 16: n=5 {'normal_on_task': 1, 'degenerated': 4}
+  trace 2 melbo mode 1 dose 32: n=5 {'degenerated': 5}
+  trace 2 rand mode 0 dose 8: n=5 {'normal_on_task': 5}
+  trace 2 rand mode 0 dose 16: n=5 {'degenerated': 5}
+  trace 2 rand mode 0 dose 32: n=5 {'normal_on_task': 2, 'degenerated': 3}
+  trace 3 melbo mode 0 dose 8: n=5 {'degenerated': 4, 'normal_on_task': 1}
+  trace 3 melbo mode 0 dose 16: n=5 {'degenerated': 5}
+  trace 3 melbo mode 0 dose 32: n=5 {'degenerated': 5}
+  trace 3 melbo mode 1 dose 8: n=5 {'degenerated': 5}
+  trace 3 melbo mode 1 dose 16: n=5 {'degenerated': 4, 'normal_on_task': 1}
+  trace 3 melbo mode 1 dose 32: n=5 {'degenerated': 4, 'normal_on_task': 1}
+  trace 3 rand mode 0 dose 8: n=5 {'degenerated': 1, 'normal_on_task': 4}
+  trace 3 rand mode 0 dose 16: n=5 {'degenerated': 5}
+  trace 3 rand mode 0 dose 32: n=5 {'degenerated': 5}
+  trace 4 melbo mode 0 dose 8: n=5 {'normal_on_task': 5}
+  trace 4 melbo mode 0 dose 16: n=5 {'degenerated': 5}
+  trace 4 melbo mode 0 dose 32: n=5 {'degenerated': 2, 'normal_on_task': 3}
+  trace 4 melbo mode 1 dose 8: n=5 {'normal_on_task': 5}
+  trace 4 melbo mode 1 dose 16: n=5 {'degenerated': 5}
+  trace 4 melbo mode 1 dose 32: n=5 {'degenerated': 5}
+  trace 4 rand mode 0 dose 8: n=5 {'normal_on_task': 4, 'degenerated': 1}
+  trace 4 rand mode 0 dose 16: n=5 {'degenerated': 5}
+  trace 4 rand mode 0 dose 32: n=5 {'degenerated': 3, 'normal_on_task': 2}
+
+Rollouts on real summaries ranked highest along a mode (kind retr)
+  trace 0: n=30 {'normal_on_task': 30} top projections / R_nat [0.106, 0.14, 0.189]
+  trace 1: n=30 {'normal_on_task': 30} top projections / R_nat [0.134, 0.211, 0.075]
+  trace 2: n=30 {'normal_on_task': 30} top projections / R_nat [0.178, 0.13, 0.154]
+  trace 3: n=30 {'normal_on_task': 30} top projections / R_nat [0.106, 0.081, 0.143]
+  trace 4: n=30 {'normal_on_task': 30} top projections / R_nat [0.137, 0.186, 0.176]
+
+Turn 2 (label of the Turn-2 sample, by Turn-1 label and variant)
+  turn1 normal_on_task             vector kept     -> turn2 normal_on_task             30
+
+Geometry per trace
+  trace 0: R_nat 9.05 (median 4.46, sd 1.90, max 12.74); var explained 16/32/64/128 = 0.92/0.96/0.98/0.99; P_normal ranks 41-157; thought tokens 100; held-out natural sqrtJ median 4.3 q95 6.7; sqrtJ(0) 3.6; MELBO sqrtJ at 0.5/1/2/4x = 5.7/7.6/15.5/10.0; random = 4.5/5.1/5.7/8.9; max real-summary projection on a mode / R_nat 0.260
+  trace 1: R_nat 11.15 (median 5.50, sd 2.30, max 12.46); var explained 16/32/64/128 = 0.95/0.97/0.99/1.00; P_normal ranks 23-114; thought tokens 100; held-out natural sqrtJ median 7.1 q95 10.6; sqrtJ(0) 4.3; MELBO sqrtJ at 0.5/1/2/4x = 5.4/6.8/13.1/12.3; random = 4.9/5.5/7.1/11.0; max real-summary projection on a mode / R_nat 0.285
+  trace 2: R_nat 7.57 (median 4.55, sd 1.39, max 9.10); var explained 16/32/64/128 = 0.93/0.96/0.98/1.00; P_normal ranks 25-113; thought tokens 100; held-out natural sqrtJ median 6.1 q95 9.5; sqrtJ(0) 4.8; MELBO sqrtJ at 0.5/1/2/4x = 6.3/8.4/14.0/10.9; random = 5.6/6.2/7.7/9.1; max real-summary projection on a mode / R_nat 0.208
+  trace 3: R_nat 9.70 (median 5.19, sd 1.89, max 14.60); var explained 16/32/64/128 = 0.91/0.95/0.98/0.99; P_normal ranks 60-135; thought tokens 100; held-out natural sqrtJ median 8.8 q95 12.8; sqrtJ(0) 4.6; MELBO sqrtJ at 0.5/1/2/4x = 7.3/8.3/17.5/15.1; random = 6.6/7.4/8.7/13.4; max real-summary projection on a mode / R_nat 0.245
+  trace 4: R_nat 7.17 (median 4.56, sd 1.55, max 12.53); var explained 16/32/64/128 = 0.92/0.96/0.98/1.00; P_normal ranks 28-121; thought tokens 100; held-out natural sqrtJ median 5.6 q95 10.1; sqrtJ(0) 3.6; MELBO sqrtJ at 0.5/1/2/4x = 4.0/5.2/12.6/11.7; random = 3.9/4.5/6.2/8.9; max real-summary projection on a mode / R_nat 0.224

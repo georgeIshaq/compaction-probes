@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 464/1188 [00:00<00:00, 4612.65it/s]Loading weights: 100%|██████████| 1188/1188 [00:00<00:00, 7433.09it/s]
+[     21s] OOM in generate, batch -> 8
+[     91s] summaries batch 16: seconds 76.9 max tokens 301 peak GB 91.0
+[     96s] OOM in generate, batch -> 14
+[    102s] OOM in generate, batch -> 7
+[    230s] summaries batch 28: seconds 139.5 max tokens 305 peak GB 88.6
+[    256s] rollouts batch 20: seconds 25.7 max tokens 254 peak GB 75.4
+[    271s] OOM in generate, batch -> 20
+[    330s] rollouts batch 40: seconds 73.8 max tokens 319 peak GB 87.5
+[    332s] melbo batch 1: step seconds [1.44, 0.21, 0.19, 0.19, 0.19] peak GB 67.9
+[    332s] replay vs hooked forward at l_late: max |diff| 0.0 | shift from clean 58.75050735473633
+[    336s] melbo batch 2: step seconds [2.23, 0.37, 0.36, 0.35, 0.35] peak GB 77.6
+[    342s] melbo batch 3: step seconds [3.05, 0.54, 0.51, 0.51, 0.51] peak GB 87.2
+[    342s] BENCH_DONE

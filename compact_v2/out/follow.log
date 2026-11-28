@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 453/1188 [00:00<00:00, 4526.12it/s]Loading weights: 100%|██████████| 1188/1188 [00:00<00:00, 7414.22it/s]
+[    218s] follow trace 0 rollouts 45 turn2 0
+[    418s] follow trace 1 rollouts 90 turn2 0
+[    623s] follow trace 2 rollouts 135 turn2 0
+[    822s] follow trace 3 rollouts 180 turn2 0
+[   1014s] follow trace 4 rollouts 225 turn2 0
+[   1014s] FOLLOW_DONE

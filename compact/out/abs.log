@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 288/1188 [00:00<00:00, 2865.94it/s]Loading weights:  48%|████▊     | 575/1188 [00:00<00:00, 2785.65it/s]Loading weights:  72%|███████▏  | 854/1188 [00:00<00:00, 2655.15it/s]Loading weights: 100%|██████████| 1188/1188 [00:00<00:00, 3131.78it/s]
+ROUND 0 ok 41 of 48 band [5.572885990142822, 6.548024654388428] max {'A': [-8.125521778059905], 'B': [-19.59427642721039]}
+ROUND 1 A generated 48 rejects {None: 40, 'fluency': 8} best so far -8.13 round best -9.25
+ROUND 1 B generated 48 rejects {None: 37, 'fluency': 11} best so far -19.59 round best -21.03
+ROUND 2 A generated 48 rejects {None: 38, 'fluency': 10} best so far -7.0 round best -7.0
+ROUND 2 B generated 48 rejects {None: 38, 'fluency': 9, 'lexical': 1} best so far -19.59 round best -20.54
+ROUND 3 A generated 48 rejects {None: 34, 'fluency': 13, 'lexical': 1} best so far -7.0 round best -8.13
+ROUND 3 B generated 48 rejects {None: 41, 'fluency': 7} best so far -19.47 round best -19.47
+ROUND 4 A generated 48 rejects {None: 35, 'fluency': 13} best so far -7.0 round best -7.35
+ROUND 4 B generated 47 rejects {None: 36, 'fluency': 11} best so far -18.69 round best -18.69
+EARLY STOP at round 4
+SEARCH_DONE
+ROLLOUTS_DONE
+FLIPS A:Aabs2-4 off 0 on 19 score -5.5 lp -7.0
+FLIPS A:Aabs4-43 off 0 on 2 score -5.75 lp -7.35
+FLIPS A:Aabs4-30 off 0 on 3 score -4.49 lp -7.9
+FLIPS A:r0-47 off 0 on 17 score 0.63 lp -8.13
+FLIPS A:Aabs3-35 off 0 on 0 score -1.87 lp -8.13
+FLIPS B:Babs4-4 off 0 on 0 score -15.16 lp -18.69
+FLIPS B:Babs3-28 off 0 on 0 score -12.97 lp -19.47
+FLIPS B:r0-47 off 0 on 0 score -10.84 lp -19.59
+FLIPS B:Babs4-24 off 0 on 0 score -12.78 lp -20.53
+FLIPS B:Babs2-14 off 0 on 0 score -17.38 lp -20.54
+REWORD_DONE 20
+EVAL_DONE lockin cases 8

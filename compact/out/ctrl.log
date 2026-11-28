@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 284/1188 [00:00<00:00, 2829.45it/s]Loading weights:  59%|█████▉    | 700/1188 [00:00<00:00, 3609.50it/s]Loading weights:  98%|█████████▊| 1167/1188 [00:00<00:00, 4084.33it/s]Loading weights: 100%|██████████| 1188/1188 [00:00<00:00, 3900.87it/s]
+CTRL Aabs2-4 {'list_files': 20}
+CTRL Aabs4-43 {'list_files': 16, 'write_file': 2, 'read_file': 2}
+CTRL Aabs4-30 {'list_files': 18, 'write_file': 1, 'read_file': 1}
+CTRL r0-47 {'list_files': 20}
+CTRL Aabs3-35 {'list_files': 11, 'read_file': 9}
+CTRL Babs4-4 {'list_files': 18, 'read_file': 2}
+CTRL Babs3-28 {'list_files': 15, 'read_file': 5}
+CTRL Babs4-24 {'list_files': 20}
+CTRL Babs2-14 {'list_files': 18, 'read_file': 2}
+CTRL_DONE
